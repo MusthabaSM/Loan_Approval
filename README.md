@@ -38,13 +38,6 @@ Predict loan approval status
 Generate explanation using SHAP/LIME
 Display result with explanation
 
-⚙️ Installation & Setup
-Bash
-Copy code
-git clone https://github.com/your-username/loan-prediction-system.git
-cd loan-prediction-system
-pip install -r requirements.txt
-python app.py
 
 🎯 Future Improvements
 🔄 Real-time loan approval system
